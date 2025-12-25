@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Поддержка проекта</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1220;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: #111827;
+            padding: 30px;
+            border-radius: 16px;
+            max-width: 420px;
+            width: 100%;
+            text-align: center;
+        }
+        h1 {
+            margin-top: 0;
+            font-size: 28px;
+        }
+        p {
+            opacity: 0.85;
+        }
+        .prices {
+            margin: 20px 0;
+        }
+        .prices div {
+            margin: 8px 0;
+        }
+        a.btn {
+            display: block;
+            margin-top: 20px;
+            padding: 14px;
+            background: #22c55e;
+            color: black;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 12px;
+            font-weight: bold;
+        }
+        a.btn:hover {
+            background: #16a34a;
+        }
+        .footer {
+            margin-top: 20px;
+            font-size: 13px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Поддержка проекта</h1>
+    <p>Если вам нравится проект, вы можете поддержать его развитиe</p>
+
+    <div class="prices">
+        <div>❤️ 50 ₽ — Спасибо</div>
+        <div>⭐ 100 ₽ — Поддержка</div>
+        <div>🔥 200 ₽ — Большая поддержка</div>
+        <div>👑 500 ₽ — Максимум</div>
+    </div>
+
+    <!-- ВСТАВЬ СВОЮ ССЫЛКУ DONATIONALERTS -->
+    <a class="btn" href="https://www.donationalerts.com/r/semen22222" target="_blank">
+        Поддержать
+    </a>
+
+    <div class="footer">
+        Оплата проходит через DonationAlerts
+    </div>
+</div>
+
+</body>
+</html>
